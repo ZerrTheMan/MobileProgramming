@@ -1,0 +1,19 @@
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+<!-- Основная тема приложения -->
+<style name="Theme.PrMP" parent="Theme.AppCompat.Light.DarkActionBar">
+    <!-- ... -->
+</style>
+
+<!-- Тема для Splash Screen -->
+<style name="Theme.App.Starting" parent="Theme.SplashScreen">
+    <!-- Цвет фона -->
+    <item name="windowSplashScreenBackground">@color/white</item>
+    <!-- Иконка (можно использовать ту же, что и для приложения) -->
+    <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_animated</item>
+    <!-- Цвет иконки, если нужно -->
+    <!-- <item name="windowSplashScreenIconBackgroundColor">@color/blue</item> -->
+    <!-- Тема, которая будет после заставки -->
+    <item name="postSplashScreenTheme">@style/Theme.PrMP</item>
+</style>
+</resources>
